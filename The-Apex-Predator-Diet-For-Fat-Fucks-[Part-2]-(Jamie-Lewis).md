@@ -74,12 +74,19 @@ Carbohydrates. Protein-rich foods increase dopamine and norepinephrine, which me
 If you do decide to try it, I did a quick google search to see which kinds of cheese might work for this diet. I'll say right off I know [nothing] about cheese and despise it. Thus, I'm making recommendations on macronutrient ratios:
 
 • Gruyere Cheese - This seems to be about as close to beef ribs as you can get in a cheese. If you want to sit down to a pound of this a day, have at it. 40g of protein and 42g of fat per cup with<1g carbs
+
 • Limburger Cheese- Damn near as good for you as Gruyere, provided you can tolerate the smell.
+
 • Goat Cheese, Hard Type 
+
 • Brie Cheese
+
 • Edam Cheese
+
 • Monterrey Cheese
+
 • Muenster Cheese
+
 • Camembert Cheese
  
 Up next, NTFF and the Rampage explained fully and completely.
