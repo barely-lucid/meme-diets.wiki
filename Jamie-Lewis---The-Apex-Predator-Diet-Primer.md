@@ -22,3 +22,13 @@ The Apex Predator Diet is a at its core a cyclical ketogenic diet, not unlike th
 5. **You're not insane with hunger at all times.** When hungry, "people tend to conserve energy rather than expend it."(Russell 148) That's definitively not a good thing if you're training hard,especially if you're dieting for a competition and/or training twice a day. I used this diet to cut for two meets and ended up on the underside of 7% bodyfat, making my water cut easier,increasing my strength to weight ratio, and allowing me to look amazing while lifting big weights.
 
 6. **You have planned, insane, gluttonous cheat meals.** These serve a variety of purposes, and they match the occasional gorge of a predator nicely.
+
+***
+
+Because I realize experimentation is scary, and I've already done plenty of experimenting, I've got four basic permutations of this diet. The first three are fairly self- explanatory, and will be broken out by bodyfat percentage (see the chart below). The last is because I get a lot of emails from people whining about pre- and post-workout carbs. They're of the opinion that they're indispensable, though I would dispute that opinion. For those ladies out there who absolutely must have your carbs or you will turn into a raging ball of hormone-fueled fury, laying waste to everything in your path as you make for the counter at Auntie Annie's in the mall, this should suit your purposes nicely as well.
+
+![](https://files.catbox.moe/4k8xgp.png)
+
+**Components of the Apex Predator Diet**
+
+Before we get into the finer points of the diet, let's cover a couple of basics- food and supplement choices. The reason why I've christened this diet the Apex Predator Diet is due to the awesome food choices you'll be making. Nowhere will you find bland, tasteless, rubbery bullshit like chicken breasts and steamed broccoli. On this diet, you won't even need utensils, most of the time, because your food should come with a built-in handle- bone. Bone is an integral part of meat, and ripping an animal's flesh off its bones with your teeth is a primal, visceral, ethereal act that stands in stark defiance to modern life and harkens to a time when men were men and women appreciated real men, in addition to being tougher than most of the "men" you see waddling their sloppy asses around the mall these days. As such, it would stand to reason that if we want to regain that former glory, strength,and aggressive awesomeness [we had in times past](http://chaosandpain.blogspot.com/2009/09/stemming-tide-of-deevolution.html), we should eat like our forebears.
